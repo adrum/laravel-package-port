@@ -8,7 +8,13 @@
         "go": {
             "status": "ported",
             "name": "github.com/orhan17/laravel-trend-go",
-            "url": "https://github.com/orhan17/laravel-trend-go"
+            "url": "https://github.com/orhan17/laravel-trend-go",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/trend",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/trend"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
