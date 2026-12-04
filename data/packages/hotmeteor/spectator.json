@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "hotmeteor/spectator",
+    "description": "Testing helpers for your OpenAPI spec",
+    "repository": "https://github.com/hotmeteor/spectator",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,33 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-passkeys",
+    "description": "Use passkeys in your Laravel app",
+    "repository": "https://github.com/spatie/laravel-passkeys",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No port of Spatie's package yet. laravel-go-passkeys ports the first-party laravel/passkeys.",
+            "alternatives": [
+                {
+                    "name": "github.com/WendellAdriel/laravel-go-passkeys",
+                    "url": "https://github.com/WendellAdriel/laravel-go-passkeys"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No port of Spatie's package yet. laravel-passkey and laravel-passkeys-rust port the first-party laravel/passkeys.",
+            "alternatives": [
+                {
+                    "name": "laravel-passkey",
+                    "url": "https://github.com/rivervo/laravel-passkey"
+                },
+                {
+                    "name": "laravel-passkeys-rust",
+                    "url": "https://github.com/mischasigtermans/laravel-passkeys-rust"
+                }
+            ]
+        }
+    }
+}

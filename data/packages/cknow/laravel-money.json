@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "cknow/laravel-money",
+    "description": "Laravel Money",
+    "repository": "https://github.com/cknow/laravel-money",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. RanaMoizHaider's laravel-money is a separate Money type for Laravel for Rust, not a port of this package's API.",
+            "alternatives": [
+                {
+                    "name": "laravel-money",
+                    "url": "https://github.com/RanaMoizHaider/laravel-money"
+                }
+            ]
+        }
+    }
+}

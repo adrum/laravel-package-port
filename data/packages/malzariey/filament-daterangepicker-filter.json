@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "malzariey/filament-daterangepicker-filter",
+    "description": "This package uses daterangepciker library to filter date by a range or predefined date ranges (Today , Yesterday ...etc)",
+    "repository": "https://github.com/malzariey/filament-daterangepicker-filter",
+    "first_party": false,
+    "ports": {}
+}

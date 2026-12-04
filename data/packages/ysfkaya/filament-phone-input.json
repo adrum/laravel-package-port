@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "ysfkaya/filament-phone-input",
+    "description": "A phone input component for Laravel Filament",
+    "repository": "https://github.com/ysfkaya/filament-phone-input",
+    "first_party": false,
+    "ports": {}
+}

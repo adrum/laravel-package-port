@@ -1,0 +1,23 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-flare",
+    "description": "Send Laravel errors to Flare",
+    "repository": "https://github.com/spatie/laravel-flare",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/spatie/flare-client-go",
+            "url": "https://github.com/spatie/flare-client-go",
+            "official": true,
+            "notes": "Spatie's Flare client for Go, with a Laravel for Go integration in `flarelaravel`."
+        },
+        "rust": {
+            "status": "ported",
+            "name": "flareapp-laravel",
+            "url": "https://github.com/spatie/flare-client-rust",
+            "official": true,
+            "notes": "Spatie's Flare client for Rust, with a Laravel for Rust integration."
+        }
+    }
+}

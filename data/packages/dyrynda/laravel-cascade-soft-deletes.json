@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "dyrynda/laravel-cascade-soft-deletes",
+    "description": "Cascading deletes for Eloquent models that implement soft deletes",
+    "repository": "https://github.com/michaeldyrynda/laravel-cascade-soft-deletes",
+    "first_party": false,
+    "ports": {}
+}

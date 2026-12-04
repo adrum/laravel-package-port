@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-event-sourcing",
+    "description": "The easiest way to get started with event sourcing in Laravel",
+    "repository": "https://github.com/spatie/laravel-event-sourcing",
+    "first_party": false,
+    "ports": {}
+}

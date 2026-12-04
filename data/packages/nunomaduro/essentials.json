@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "nunomaduro/essentials",
+    "description": "Just better defaults for your Laravel projects.",
+    "repository": "https://github.com/nunomaduro/essentials",
+    "first_party": false,
+    "ports": {}
+}

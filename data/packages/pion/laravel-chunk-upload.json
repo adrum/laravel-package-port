@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "pion/laravel-chunk-upload",
+    "description": "Service for chunked upload with several js providers",
+    "repository": "https://github.com/pionl/laravel-chunk-upload",
+    "first_party": false,
+    "ports": {}
+}

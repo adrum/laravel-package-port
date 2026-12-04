@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "artisansdk/ratelimiter",
+    "description": "A leaky bucket rate limiter and corresponding middleware with route-level granularity compatible with Laravel.",
+    "repository": "https://github.com/artisansdk/ratelimiter",
+    "first_party": false,
+    "ports": {}
+}

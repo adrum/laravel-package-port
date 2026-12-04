@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "beyondcode/laravel-dump-server",
+    "description": "Symfony Var-Dump Server for Laravel",
+    "repository": "https://github.com/beyondcode/laravel-dump-server",
+    "first_party": false,
+    "ports": {}
+}

@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "bezhansalleh/filament-shield",
+    "description": "Filament support for `spatie/laravel-permission`.",
+    "repository": "https://github.com/bezhanSalleh/filament-shield",
+    "first_party": false,
+    "ports": {}
+}

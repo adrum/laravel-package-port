@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "jeffgreco13/filament-breezy",
+    "description": "A custom package for Filament with login flow, profile and teams support.",
+    "repository": "https://github.com/Jacobtims/filament-breezy",
+    "first_party": false,
+    "ports": {}
+}

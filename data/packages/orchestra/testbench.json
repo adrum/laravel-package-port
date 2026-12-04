@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "orchestra/testbench",
+    "description": "Laravel Testing Helper for Packages Development",
+    "repository": "https://github.com/orchestral/testbench",
+    "first_party": false,
+    "ports": {}
+}

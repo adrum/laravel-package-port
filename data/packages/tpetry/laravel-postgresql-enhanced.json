@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "tpetry/laravel-postgresql-enhanced",
+    "description": "Support for many missing PostgreSQL specific features",
+    "repository": "https://github.com/tpetry/laravel-postgresql-enhanced",
+    "first_party": false,
+    "ports": {}
+}

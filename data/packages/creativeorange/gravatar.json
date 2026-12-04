@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "creativeorange/gravatar",
+    "description": "A Laravel Gravatar package for retrieving gravatar image URLs or checking the existance of an image.",
+    "repository": "https://github.com/brainpink/gravatar",
+    "first_party": false,
+    "ports": {}
+}

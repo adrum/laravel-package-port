@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "pxlrbt/filament-excel",
+    "description": "Supercharged Excel exports for Filament Resources",
+    "repository": "https://github.com/pxlrbt/filament-excel",
+    "first_party": false,
+    "ports": {}
+}

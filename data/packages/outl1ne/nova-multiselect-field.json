@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "outl1ne/nova-multiselect-field",
+    "description": "A multiple select field for Laravel Nova.",
+    "repository": "https://github.com/outl1ne/nova-multiselect-field",
+    "first_party": false,
+    "ports": {}
+}

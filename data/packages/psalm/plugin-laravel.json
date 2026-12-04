@@ -1,0 +1,17 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "psalm/plugin-laravel",
+    "description": "Psalm plugin for Laravel",
+    "repository": "https://github.com/psalm/psalm-plugin-laravel",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "not-applicable",
+            "notes": "Go is type-checked at compile time, and `go vet` covers lint-style analysis."
+        },
+        "rust": {
+            "status": "not-applicable",
+            "notes": "Rust is type-checked at compile time, and Clippy covers lint-style analysis."
+        }
+    }
+}
