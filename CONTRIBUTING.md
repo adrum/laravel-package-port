@@ -31,9 +31,15 @@ Found (or built) a Rust or Go port of a package? Open its file in `data/packages
 
 Any language you leave out of `ports` shows as **Needs port**.
 
+### What counts as a port
+
+A port must be a real, usable library for [Laravel for Rust](https://github.com/laravel/rust-framework) or [Laravel for Go](https://github.com/laravel/go-framework): published source code with install instructions that plugs into the framework. We don't list apps, demos, tutorials, course projects, starter kits, personal sites, or empty repositories. General-purpose Rust or Go libraries that aren't built for Laravel can only be listed under `alternatives` (see [More than one port](#more-than-one-port)).
+
+Before opening a pull request, check that the package's file doesn't already list your repository's URL as its main entry or under `alternatives`.
+
 ### Official and community ports
 
-Set `"official": true` when the package's original author made the port: the same person or organization that owns the package's repository or Composer vendor (for example `spatie/laravel-csp-rust` for `spatie/laravel-csp`, or `barryvdh/go-laravel-debugbar` for `barryvdh/laravel-debugbar`). Leave it out for ports by anyone else, which the site labels as community ports (for example `rivervo/laravel-cashier`, a port of `laravel/cashier` that isn't by the Laravel team). Only `ported` and `in-progress` entries are labeled; both kinds count the same in every total.
+Set `"official": true` when the package's original author made the port: the same person or organization that owns the package's repository or Composer vendor (for example `spatie/laravel-csp-rust` for `spatie/laravel-csp`, or `barryvdh/go-laravel-debugbar` for `barryvdh/laravel-debugbar`). A port by a different account also counts as official when the original repository or its README links to it as the official port, or when the author hosts it on their own site (for example Flux for React on fluxui.dev for `livewire/flux`). Leave the flag out for ports by anyone else, which the site labels as community ports (for example `rivervo/laravel-cashier`, a port of `laravel/cashier` that isn't by the Laravel team), even when they port the package one-for-one. Only `ported` and `in-progress` entries are labeled; both kinds count the same in every total.
 
 `official` works on entries under `alternatives` too.
 
@@ -42,14 +48,16 @@ Set `"official": true` when the package's original author made the port: the sam
 | Status           | Use it when…                                                                 | `url` required? |
 |------------------|------------------------------------------------------------------------------|-----------------|
 | `ported`         | A usable port exists.                                                        | Yes             |
-| `in-progress`    | Someone is actively building one. Link to the repo, issue, or PR.            | Yes             |
+| `in-progress`    | Someone is actively building one, or its README says it's unfinished or unreleased. Link to the repo, issue, or PR. | Yes |
 | `built-in`       | The framework in that language already covers it, so no package is needed.  | No, but add `notes` |
 | `not-applicable` | The package only makes sense in PHP (e.g. a PHP static analyzer).            | No, but add `notes` |
 | `needs-port`     | Nothing exists yet. This is the default, so you rarely need to write it.     | No              |
 
+An early release that works, such as a v0.x or beta version, counts as `ported`.
+
 ### More than one port
 
-If a package has several ports, list the extras under `alternatives`. When the original author has a port, it is always the main entry, even if a community port is more complete. Otherwise, use the most complete port:
+If a package has several ports, list the extras under `alternatives`. When the original author has a port, it is always the main entry, even if it is still `in-progress` and a community port is more complete; move the previous main entry into `alternatives`. Otherwise, use the most complete port. If the package already has a `ported` main entry, add a new community port under `alternatives`. Never remove an existing port, and never replace an official main entry with a community port:
 
 ```json
 "rust": {
@@ -77,7 +85,19 @@ Be picky about the main entry. It should be the original author's port, or a por
 
 ## Adding a package
 
-Create `data/packages/{vendor}/{package}.json`. The file path must match the Composer package name. Copy an existing file as a starting point and fill in:
+The site tracks the most-used Laravel packages, ranked by **monthly** Packagist downloads. Total downloads favor packages that peaked years ago, so we don't use them.
+
+A new package must:
+
+- have at least **250,000 monthly downloads** on Packagist,
+- be built for Laravel: not a general-purpose PHP library, not a framework internal such as `illuminate/*`, and not a package that mostly arrives as another package's dependency,
+- not be a plugin or add-on of a package we already track (for example a single Socialite provider), or a renamed copy of one,
+- not be a product built on Laravel, such as a CMS,
+- be maintained: not abandoned on Packagist, with a release in the last two years.
+
+A tracked package stays on the list as long as it keeps at least **100,000 monthly downloads**, so normal swings in download counts don't make packages drop off and come back.
+
+To add one, create `data/packages/{vendor}/{package}.json`. The file path must match the Composer package name. Copy an existing file as a starting point and fill in:
 
 - `name`: the Composer package name
 - `description`: a one-line description (the Packagist description is fine)
@@ -87,8 +107,6 @@ Create `data/packages/{vendor}/{package}.json`. The file path must match the Com
 - `ports`: `{}` if you don't know of any ports
 
 Leave download and star counts alone. They're pulled from Packagist automatically into `data/stats.json`.
-
-We're aiming for packages people actually use in Laravel apps. Low-download packages or packages that aren't Laravel-specific may not be accepted.
 
 ## Adding a language
 

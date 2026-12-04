@@ -24,7 +24,7 @@ The full dataset is also available as JSON at `/packages.json`.
 
 ## Contributing
 
-Know of a port? Click **Edit** next to a package on the site, add it, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) for statuses, adding packages, and adding languages.
+Know of a port? Click **Edit** next to a package on the site, add it, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) for what counts as a port, statuses, which packages we track, and adding languages.
 
 ## Development
 
