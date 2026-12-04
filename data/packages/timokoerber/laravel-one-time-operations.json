@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "timokoerber/laravel-one-time-operations",
+    "description": "Run operations once after deployment - just like you do it with migrations!",
+    "repository": "https://github.com/TimoKoerber/laravel-one-time-operations",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-operations runs one-time operations tracked like migrations (`operations:make`, `operations:process`, `operations:status`, manual operations, tenants), but it ports a fork of this package and does not dispatch operations to the queue or support tags.",
+            "alternatives": [
+                {
+                    "name": "laravel-operations-rs",
+                    "url": "https://github.com/jfatr/laravel-operations-rs"
+                }
+            ]
+        }
+    }
+}
