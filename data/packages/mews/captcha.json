@@ -12,6 +12,10 @@
             "notes": "Direct port of mews/captcha 3.5.1 to Laravel for Go, maintained by Bowerbird SI, released as v0.1.0 (alpha). All 87 abilities in its parity.toml are covered by tests (52) or listed as deliberate differences with a reason (35), checked against the same 44 fixtures generated from the PHP package. Session and keyed captchas, the five profiles and custom ones, math captchas, the drawing options, validation rules and template helpers. Release: https://github.com/bowerbird-si/laravel-go-captcha/releases/tag/v0.1.0 · Parity: https://github.com/bowerbird-si/laravel-go-captcha/blob/v0.1.0/parity.toml · Docs: https://oss.bowerbird.si/go-captcha/. `github.com/mojocn/base64Captcha` is a general-purpose library, not a Laravel package.",
             "alternatives": [
                 {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/captcha",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/captcha"
+                },
+                {
                     "name": "github.com/mojocn/base64Captcha",
                     "url": "https://github.com/mojocn/base64Captcha"
                 }
