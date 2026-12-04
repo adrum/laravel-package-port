@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/VictorAvelar/mollie-api-go/v4` is a general-purpose library, not a Laravel package. A community SDK for Mollie's API.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/mollie",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/mollie",
+            "notes": "Mollie API client (payments, refunds, captures, customers, mandates, subscriptions, orders, methods, settlements and more), webhook signature validation and handler, Mollie Connect and a mock client.",
             "alternatives": [
                 {
                     "name": "github.com/VictorAvelar/mollie-api-go/v4",
