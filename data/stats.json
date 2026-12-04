@@ -256,11 +256,6 @@
             "monthly_downloads": 15516867,
             "stars": 6556
         },
-        "laravel-doctrine/orm": {
-            "total_downloads": 5952424,
-            "monthly_downloads": 95981,
-            "stars": 836
-        },
         "laravel-lang/lang": {
             "total_downloads": 14850609,
             "monthly_downloads": 1120263,
@@ -320,11 +315,6 @@
             "total_downloads": 6681259,
             "monthly_downloads": 190303,
             "stars": 1614
-        },
-        "laravel/folio": {
-            "total_downloads": 902514,
-            "monthly_downloads": 59203,
-            "stars": 608
         },
         "laravel/fortify": {
             "total_downloads": 82768968,
@@ -486,11 +476,6 @@
             "monthly_downloads": 318665,
             "stars": 177
         },
-        "mariuzzo/laravel-js-localization": {
-            "total_downloads": 4447521,
-            "monthly_downloads": 86114,
-            "stars": 606
-        },
         "matanyadaev/laravel-eloquent-spatial": {
             "total_downloads": 4967902,
             "monthly_downloads": 376056,
@@ -645,16 +630,6 @@
             "total_downloads": 50500042,
             "monthly_downloads": 2862620,
             "stars": 3040
-        },
-        "protonemedia/laravel-cross-eloquent-search": {
-            "total_downloads": 661471,
-            "monthly_downloads": 31580,
-            "stars": 1132
-        },
-        "protonemedia/laravel-xss-protection": {
-            "total_downloads": 873661,
-            "monthly_downloads": 53409,
-            "stars": 150
         },
         "psalm/plugin-laravel": {
             "total_downloads": 7776041,
@@ -876,16 +851,6 @@
             "monthly_downloads": 384471,
             "stars": 1307
         },
-        "spatie/laravel-mailcoach-mailer": {
-            "total_downloads": 604572,
-            "monthly_downloads": 47946,
-            "stars": 26
-        },
-        "spatie/laravel-mailcoach-sdk": {
-            "total_downloads": 566793,
-            "monthly_downloads": 45348,
-            "stars": 42
-        },
         "spatie/laravel-markdown": {
             "total_downloads": 5549010,
             "monthly_downloads": 337454,
@@ -895,11 +860,6 @@
             "total_downloads": 59138770,
             "monthly_downloads": 3962785,
             "stars": 6172
-        },
-        "spatie/laravel-missing-page-redirector": {
-            "total_downloads": 1677697,
-            "monthly_downloads": 49146,
-            "stars": 508
         },
         "spatie/laravel-model-states": {
             "total_downloads": 10129100,
@@ -915,11 +875,6 @@
             "total_downloads": 7338090,
             "monthly_downloads": 175558,
             "stars": 1639
-        },
-        "spatie/laravel-og-image": {
-            "total_downloads": 141015,
-            "monthly_downloads": 15694,
-            "stars": 38
         },
         "spatie/laravel-package-tools": {
             "total_downloads": 210705888,
@@ -976,11 +931,6 @@
             "monthly_downloads": 1272307,
             "stars": 1524
         },
-        "spatie/laravel-site-search": {
-            "total_downloads": 147427,
-            "monthly_downloads": 2832,
-            "stars": 310
-        },
         "spatie/laravel-sitemap": {
             "total_downloads": 21743435,
             "monthly_downloads": 1276419,
@@ -1000,11 +950,6 @@
             "total_downloads": 4405040,
             "monthly_downloads": 227855,
             "stars": 526
-        },
-        "spatie/laravel-suspicious-login": {
-            "total_downloads": 12782,
-            "monthly_downloads": 12782,
-            "stars": 42
         },
         "spatie/laravel-tags": {
             "total_downloads": 15617814,
@@ -1035,11 +980,6 @@
             "total_downloads": 13500212,
             "monthly_downloads": 837255,
             "stars": 1082
-        },
-        "spatie/lighthouse-php": {
-            "total_downloads": 131983,
-            "monthly_downloads": 26782,
-            "stars": 270
         },
         "spatie/opening-hours": {
             "total_downloads": 7176214,
@@ -1080,11 +1020,6 @@
             "total_downloads": 138701318,
             "monthly_downloads": 9544331,
             "stars": 971
-        },
-        "spatie/url-signer": {
-            "total_downloads": 3012059,
-            "monthly_downloads": 97745,
-            "stars": 443
         },
         "srmklive/paypal": {
             "total_downloads": 5398943,
