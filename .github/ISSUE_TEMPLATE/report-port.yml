@@ -2,6 +2,10 @@ name: Report a port
 description: Know of a port but don't want to open a PR? Tell us here.
 labels: [data]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Heads up: this list is maintained with help from Amp, an AI coding agent. It checks GitHub for new Rust and Go ports every hour and reviews reports and pull requests against the rules in [CONTRIBUTING.md](https://github.com/tighten/laravel-package-port/blob/main/CONTRIBUTING.md#how-this-list-is-maintained), so you may see an automated reply posted from Matt Stauffer's account. Matt reads every thread.
   - type: input
     id: package
     attributes:

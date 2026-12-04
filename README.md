@@ -26,6 +26,8 @@ The full dataset is also available as JSON at `/packages.json`.
 
 Know of a port? Click **Edit** next to a package on the site, add it, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) for what counts as a port, statuses, which packages we track, and adding languages.
 
+The list is maintained with help from [Amp](https://ampcode.com), an AI coding agent. It checks GitHub for new ports every hour and reviews pull requests against the rules in CONTRIBUTING.md, so you may see automated replies posted from Matt Stauffer's account. See [How this list is maintained](CONTRIBUTING.md#how-this-list-is-maintained).
+
 ## Development
 
 ```bash

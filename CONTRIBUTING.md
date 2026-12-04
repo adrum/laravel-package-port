@@ -2,6 +2,21 @@
 
 Thanks for helping track the Laravel ecosystem beyond PHP! All of the data on the site lives in flat JSON files in [`data/`](data). There's no database, so most contributions are a one-file pull request you can make right in GitHub's web editor.
 
+## How this list is maintained
+
+Matt Stauffer maintains this list with help from [Amp](https://ampcode.com), an AI coding agent, so don't be surprised to see automated replies:
+
+- **Hourly port check.** Every hour, Amp searches GitHub for new Laravel for Rust and Laravel for Go repositories, matches them to the packages we track, and commits the ones that qualify straight to `main`. If your port shows up on the site before your pull request is merged, that's why, and your PR may be closed as a duplicate.
+- **Pull request review.** Amp also reviews pull requests against the rules in this file, then merges them, closes them with a reason, applies a corrected version, or flags them for Matt. Its comments are posted from Matt's GitHub account and say they're automated.
+
+Both follow the same rules as everyone else, all described below:
+
+- A port must be a real, usable Laravel for Rust or Laravel for Go library, not an app, demo or general-purpose library.
+- The original author's port is always the main entry. Otherwise the main entry is the most complete direct port, covering roughly 75% or more of the package. Everything else goes under `alternatives`, and entries are promoted or demoted as ports improve.
+- New packages need at least 250,000 monthly Packagist downloads, and tracked packages stay while they keep 100,000.
+
+Matt reads every thread. If a decision looks wrong, reply on the pull request and a human will take a look.
+
 ## Reporting a port
 
 Found (or built) a Rust or Go port of a package? Open its file in `data/packages/{vendor}/{package}.json` (or click **Edit** on its row on the site) and add an entry to `ports`, keyed by the language:
@@ -57,7 +72,12 @@ An early release that works, such as a v0.x or beta version, counts as `ported`.
 
 ### More than one port
 
-If a package has several ports, list the extras under `alternatives`. When the original author has a port, it is always the main entry, even if it is still `in-progress` and a community port is more complete; move the previous main entry into `alternatives`. Otherwise, use the most complete port. If the package already has a `ported` main entry, add a new community port under `alternatives`. Never remove an existing port, and never replace an official main entry with a community port:
+If a package has several ports, list the extras under `alternatives`. The main entry should always be the port that's the best choice for someone picking one today, so it changes as ports appear and improve:
+
+- When the original author has a port, it is always the main entry, even if it is still `in-progress` and a community port is more complete.
+- Otherwise, the main entry is the most complete direct port (see below).
+- When a better port appears, promote it and move the previous main entry into `alternatives`. When the main entry falls behind, or turns out not to port this package, demote it the same way. A pull request that does this should explain why the new main entry is the better choice.
+- Never remove a port, and never replace an official main entry with a community port.
 
 ```json
 "rust": {
