@@ -11,11 +11,15 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No direct port yet. laractions covers sync and queued actions with validation, but actions can't run as controllers, listeners or commands.",
+            "notes": "No direct port yet. laractions covers sync and queued actions with validation, but actions can't run as controllers, listeners or commands. Cerebra, a port of r2luna/brain, organizes logic into queueable actions and procedures.",
             "alternatives": [
                 {
                     "name": "laractions",
                     "url": "https://github.com/edulazaro/laractions-rust"
+                },
+                {
+                    "name": "Cerebra",
+                    "url": "https://github.com/r2luna/cerebra"
                 }
             ]
         }

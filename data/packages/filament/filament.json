@@ -27,6 +27,10 @@
                 {
                     "name": "Flint",
                     "url": "https://github.com/assurrussa/flint"
+                },
+                {
+                    "name": "Larakit",
+                    "url": "https://github.com/larakitdev/larakit-go"
                 }
             ]
         },
@@ -56,6 +60,10 @@
                 {
                     "name": "Tabletop",
                     "url": "https://github.com/DiVotek/tbtop/tree/rust/packages/rust"
+                },
+                {
+                    "name": "Larakit",
+                    "url": "https://github.com/larakitdev/larakit-rust"
                 }
             ]
         }
