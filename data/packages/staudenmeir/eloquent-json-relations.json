@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "staudenmeir/eloquent-json-relations",
+    "description": "Laravel Eloquent relationships with JSON keys",
+    "repository": "https://github.com/staudenmeir/eloquent-json-relations",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "built-in",
+            "notes": "laravel-rust and serde cover JSON columns and querying or editing relations through JSON keys. laravel-json-relations adds what is missing: eager loading JSON relations for a list of models and `has` / `whereHas` filters on them.",
+            "alternatives": [
+                {
+                    "name": "laravel-json-relations-rs",
+                    "url": "https://github.com/jfatr/laravel-json-relations-rs"
+                }
+            ]
+        }
+    }
+}
