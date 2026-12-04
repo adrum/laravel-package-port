@@ -17,6 +17,10 @@
                 {
                     "name": "github.com/beratkara/tenant-core",
                     "url": "https://github.com/beratkara/tenant-core"
+                },
+                {
+                    "name": "github.com/martinshaw/laravel-go-tenancy",
+                    "url": "https://github.com/martinshaw/laravel-go-tenancy"
                 }
             ]
         },
