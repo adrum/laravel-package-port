@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/bowerbird-si/laravel-go-qrcode",
             "url": "https://github.com/bowerbird-si/laravel-go-qrcode",
-            "notes": "Community port (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers.",
+            "notes": "Bowerbird community port v0.1.0 (alpha) with styled SVG, PNG and EPS output and Laravel for Go response and view helpers. The tagged parity matrix records 23 covered and 27 diverged abilities across 74 PHP fixtures.",
             "alternatives": [
                 {
                     "name": "github.com/yeqown/go-qrcode/v2",
