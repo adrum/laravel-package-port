@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. Tabletop is an early-alpha admin panel builder with pages, tables, forms, actions and a media library, rendered in React; it has its own API and doesn't port Filament's.",
+            "status": "ported",
+            "name": "Tungsten",
+            "url": "https://github.com/florinp/tungsten",
+            "notes": "Community admin panel framework modelled on Filament: panels, resources, forms, tables, actions and widgets in Go, rendered with Inertia, React and shadcn/ui instead of Livewire. Early release (v0.2). Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's.",
             "alternatives": [
                 {
                     "name": "Tabletop",
