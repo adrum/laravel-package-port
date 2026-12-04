@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. github.com/spatie/laravel-permission-go covers roles and permissions, but not Bouncer's model-level abilities, ownership or forbidden abilities.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/bouncer",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/bouncer",
+            "notes": "Abilities and roles with the fluent allow, disallow, forbid, assign and retract API, model-scoped abilities, ownership, tenant scopes, cache, a gate, migrations and middleware.",
             "alternatives": [
                 {
                     "name": "github.com/spatie/laravel-permission-go",
