@@ -13,6 +13,10 @@
                 {
                     "name": "github.com/xuri/excelize/v2",
                     "url": "https://github.com/qax-os/excelize"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fastexcel"
                 }
             ]
         },
