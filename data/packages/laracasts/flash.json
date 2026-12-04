@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laracasts/flash",
+    "description": "Easy flash notifications",
+    "repository": "https://github.com/laracasts/flash",
+    "first_party": false,
+    "ports": {}
+}

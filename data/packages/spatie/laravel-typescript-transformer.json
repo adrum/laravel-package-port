@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-typescript-transformer",
+    "description": "Transform your PHP structures to TypeScript types",
+    "repository": "https://github.com/spatie/laravel-typescript-transformer",
+    "first_party": false,
+    "ports": {}
+}

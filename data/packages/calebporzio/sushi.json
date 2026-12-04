@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "calebporzio/sushi",
+    "description": "Eloquent's missing \"array\" driver.",
+    "repository": "https://github.com/calebporzio/sushi",
+    "first_party": false,
+    "ports": {}
+}

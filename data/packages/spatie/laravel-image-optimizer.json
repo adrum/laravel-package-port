@@ -1,0 +1,31 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "spatie/laravel-image-optimizer",
+    "description": "Optimize images in your Laravel app",
+    "repository": "https://github.com/spatie/laravel-image-optimizer",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Spatie's official image-optimizer-go ports the framework-agnostic spatie/image-optimizer, without the Laravel facade, config or middleware.",
+            "alternatives": [
+                {
+                    "name": "github.com/spatie/image-optimizer-go",
+                    "url": "https://github.com/spatie/image-optimizer-go",
+                    "official": true
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. Spatie's official image-optimizer-rust ports the framework-agnostic spatie/image-optimizer, without the Laravel facade, config or middleware.",
+            "alternatives": [
+                {
+                    "name": "spatie-image-optimizer",
+                    "url": "https://github.com/spatie/image-optimizer-rust",
+                    "official": true
+                }
+            ]
+        }
+    }
+}

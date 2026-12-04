@@ -1,0 +1,8 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "beyondcode/laravel-query-detector",
+    "description": "Laravel N+1 Query Detector",
+    "repository": "https://github.com/beyondcode/laravel-query-detector",
+    "first_party": false,
+    "ports": {}
+}
