@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "staudenmeir/laravel-adjacency-list",
+    "description": "Recursive Laravel Eloquent relationships with CTEs",
+    "repository": "https://github.com/staudenmeir/laravel-adjacency-list",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port"
+        },
+        "rust": {
+            "status": "needs-port"
+        }
+    }
+}
