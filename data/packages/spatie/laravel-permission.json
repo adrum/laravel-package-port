@@ -47,6 +47,10 @@
                 {
                     "name": "custodian-laravel",
                     "url": "https://github.com/amdad121/custodian-laravel-rust"
+                },
+                {
+                    "name": "laravel-authority",
+                    "url": "https://github.com/jamasb-morteza/laravel-rust-authority"
                 }
             ]
         }
