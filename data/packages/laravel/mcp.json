@@ -18,6 +18,10 @@
                 {
                     "name": "github.com/mark3labs/mcp-go",
                     "url": "https://github.com/mark3labs/mcp-go"
+                },
+                {
+                    "name": "github.com/reusserdesign/laravel-go-mcp",
+                    "url": "https://github.com/reusserdesign/laravel-go-mcp"
                 }
             ]
         },
@@ -41,6 +45,10 @@
                 {
                     "name": "laravel-rust-mcp-oauth",
                     "url": "https://github.com/bowerbird-si/laravel-rust-mcp-oauth"
+                },
+                {
+                    "name": "laravel-rust-mcp-access",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-mcp-access"
                 }
             ]
         }
