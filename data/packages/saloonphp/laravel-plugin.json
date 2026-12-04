@@ -1,0 +1,33 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "saloonphp/laravel-plugin",
+    "description": "The official Laravel plugin for Saloon",
+    "repository": "https://github.com/saloonphp/laravel-plugin",
+    "first_party": false,
+    "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No Laravel port yet. The built-in HTTP client has base-URL clients, retries, concurrent requests and fakes, but no connector and request classes, Artisan generators, pagination or response caching. `github.com/go-resty/resty/v2` is a general-purpose library, not a Laravel package. A REST client with retries, middleware hooks and test mocking; organizing calls into connectors and requests is left to the app.",
+            "alternatives": [
+                {
+                    "name": "github.com/go-resty/resty/v2",
+                    "url": "https://github.com/go-resty/resty"
+                }
+            ]
+        },
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. laravel-saloon ports Saloon's connectors, requests, mocking and its pagination, cache and rate-limit plugins on the built-in HTTP client, but it is very new and has no Artisan generators or request events. `reqwest-middleware` is a general-purpose library that adds a middleware chain to reqwest, with retries through `reqwest-retry`; connectors and requests are left to the app.",
+            "alternatives": [
+                {
+                    "name": "laravel-saloon",
+                    "url": "https://github.com/hsanJaballi/laravel-rust-saloon"
+                },
+                {
+                    "name": "reqwest-middleware",
+                    "url": "https://github.com/TrueLayer/reqwest-middleware"
+                }
+            ]
+        }
+    }
+}
