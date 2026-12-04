@@ -26,10 +26,14 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-rust-multitenancy",
-            "url": "https://github.com/yousefkadah/laravel-rust-multitenancy",
-            "notes": "Equivalent package, not a direct port. Covers tenant identification, database, cache, queue, session and log bootstrappers, tenant migrations and commands; no resource syncing or BelongsToPrimaryModel yet. Beta.",
+            "name": "laravel-tenancy-rs",
+            "url": "https://github.com/jfatr/laravel-tenancy-rs",
+            "notes": "Direct port of v4: single- and multi-database tenancy, PostgreSQL RLS, resource syncing, BelongsToPrimaryModel, per-tenant database users, pending tenants, maintenance mode and impersonation. No `tenants:run`, since laravel-rust has no API to call one command from another. laravel-rust-multitenancy is an equivalent package inspired by stancl/tenancy.",
             "alternatives": [
+                {
+                    "name": "laravel-rust-multitenancy",
+                    "url": "https://github.com/yousefkadah/laravel-rust-multitenancy"
+                },
                 {
                     "name": "laravel-tenancy",
                     "url": "https://github.com/rivervo/laravel-tenancy"
@@ -53,10 +57,6 @@
                 {
                     "name": "laravel-tenants",
                     "url": "https://github.com/mateffy/laravel-rust-tenants"
-                },
-                {
-                    "name": "laravel-tenancy",
-                    "url": "https://github.com/jfatr/laravel-tenancy-rs"
                 }
             ]
         }

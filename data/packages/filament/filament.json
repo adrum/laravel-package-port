@@ -6,11 +6,16 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "Tungsten",
-            "url": "https://github.com/florinp/tungsten",
-            "notes": "Community admin panel framework modelled on Filament: panels, resources, forms, tables, actions and widgets in Go, rendered with Inertia, React and shadcn/ui instead of Livewire. Early release (v0.2). Tabletop is an early-alpha admin panel builder with its own API, not a port of Filament's. Asaka is a Go-native admin panel framework with a Filament-like declarative API, not a port.",
+            "status": "in-progress",
+            "name": "Filament for Go",
+            "url": "https://filamentphp.com/go",
+            "official": true,
+            "notes": "Filament's official Go port is in progress, confirmed by the Filament team. Tungsten is a community admin panel modelled on Filament, rendered with Inertia and React; Tabletop is an early-alpha admin panel builder with its own API.",
             "alternatives": [
+                {
+                    "name": "github.com/florinp/tungsten",
+                    "url": "https://github.com/florinp/tungsten"
+                },
                 {
                     "name": "Tabletop",
                     "url": "https://github.com/DiVotek/tbtop/tree/go/packages/go"

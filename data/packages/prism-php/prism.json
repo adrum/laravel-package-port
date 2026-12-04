@@ -21,11 +21,13 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-ai",
-            "url": "https://github.com/rivervo/laravel-ai",
-            "notes": "Equivalent package, not a direct port. Talks to OpenAI, Anthropic and Gemini with tools, structured output and streaming.",
+            "status": "needs-port",
+            "notes": "No Laravel port yet. laravel-ai ports laravel/ai, a different package, and talks to OpenAI, Anthropic and Gemini with tools, structured output and streaming. `rig-core` and `genai` are general-purpose libraries.",
             "alternatives": [
+                {
+                    "name": "laravel-ai",
+                    "url": "https://github.com/rivervo/laravel-ai"
+                },
                 {
                     "name": "rig-core",
                     "url": "https://github.com/0xPlaygrounds/rig"

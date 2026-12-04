@@ -9,7 +9,7 @@
             "status": "ported",
             "name": "github.com/orhan17/laravel-telegram-bot-go",
             "url": "https://github.com/orhan17/laravel-telegram-bot-go",
-            "notes": "laravel-telegraph-go is a Laravel for Go bot integration inspired by defstudio/telegraph; equivalent package, not a direct port.",
+            "notes": "Port of the SDK and its Laravel integration: several bots, a webhook route with secret-token checks, and commands with aliases, arguments and a generated /help.",
             "alternatives": [
                 {
                     "name": "github.com/go-telegram/bot",
