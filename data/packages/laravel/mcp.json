@@ -37,6 +37,10 @@
                 {
                     "name": "laravel-rust-mcp",
                     "url": "https://github.com/bastianhenneberg/laravel-rust-mcp"
+                },
+                {
+                    "name": "laravel-rust-mcp-oauth",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-mcp-oauth"
                 }
             ]
         }

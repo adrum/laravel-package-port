@@ -15,7 +15,13 @@
             "status": "ported",
             "name": "laravel-hashids",
             "url": "https://github.com/ozkanozcan/laravel-hashids-rust",
-            "notes": "Compatible with vinkla/hashids IDs."
+            "notes": "Compatible with vinkla/hashids IDs.",
+            "alternatives": [
+                {
+                    "name": "laravel-sqids",
+                    "url": "https://github.com/ozkanozcan/laravel-sqids-rust"
+                }
+            ]
         }
     }
 }
