@@ -13,6 +13,10 @@
                 {
                     "name": "github.com/ua-parser/uap-go",
                     "url": "https://github.com/ua-parser/uap-go"
+                },
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/agent",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/agent"
                 }
             ]
         },
