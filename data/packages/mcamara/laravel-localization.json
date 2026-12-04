@@ -38,6 +38,10 @@
                 {
                     "name": "laravel-rust-i18n",
                     "url": "https://github.com/kitze/laravel-rust-i18n"
+                },
+                {
+                    "name": "laravel-rust-localization",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-localization"
                 }
             ]
         }

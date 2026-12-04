@@ -51,6 +51,10 @@
                 {
                     "name": "laravel-authority",
                     "url": "https://github.com/jamasb-morteza/laravel-rust-authority"
+                },
+                {
+                    "name": "laravel-rust-permissions",
+                    "url": "https://github.com/bastianhenneberg/laravel-rust-permissions"
                 }
             ]
         }
