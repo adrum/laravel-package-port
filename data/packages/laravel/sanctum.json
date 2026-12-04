@@ -6,10 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "github.com/orhan17/laravel-sanctum-go",
             "url": "https://github.com/orhan17/laravel-sanctum-go",
-            "notes": "Work in progress: personal access tokens with abilities, expiration and pruning, next to the session auth Laravel for Go already has for SPAs."
+            "notes": "Personal access tokens with abilities, expiration and pruning, using Laravel Sanctum's table and token format, and the session auth Laravel for Go already has for SPAs, also on API routes. Early release (v0.x)."
         },
         "rust": {
             "status": "ported",
