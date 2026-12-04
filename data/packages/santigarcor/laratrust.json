@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. github.com/spatie/laravel-permission-go covers roles and permissions, but not Laratrust's admin panel, ownership checks or its API.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/laratrust",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/laratrust",
+            "notes": "Roles, permissions and teams with the tables and migration, role, permission and ability checks, attach, detach and sync, middleware, cache, events and a seeder. No admin panel.",
             "alternatives": [
                 {
                     "name": "github.com/spatie/laravel-permission-go",
