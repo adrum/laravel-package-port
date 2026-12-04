@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "gqlgen gives schema-first GraphQL with custom directives, but nothing offers Lighthouse's directives that resolve fields from models.",
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/lighthouse",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/lighthouse",
+            "notes": "SDL-first schema built at runtime with 87 of Lighthouse's 97 applicable directives: queries, pagination, mutations, relations, soft deletes, auth, validation, batching and the print/validate commands. No subscriptions or federation.",
             "alternatives": [
                 {
                     "name": "github.com/99designs/gqlgen",
@@ -16,10 +18,10 @@
             ]
         },
         "rust": {
-            "status": "in-progress",
+            "status": "ported",
             "name": "laravel-lighthouse",
             "url": "https://github.com/ozkanozcan/laravel-lighthouse-rust",
-            "notes": "Community port of the SDL-first server with Lighthouse directive names. 58 of 98 directives so far; no subscriptions, file uploads, polymorphic relations or soft deletes yet.",
+            "notes": "SDL-first schema with 92 of Lighthouse's 97 applicable directives: queries, pagination, mutations with nesting, relations including morph and through, soft deletes, auth, validation, caching, Relay nodes, batching and the print/validate commands. No subscriptions or federation.",
             "alternatives": [
                 {
                     "name": "laravel-rust-graphql",
