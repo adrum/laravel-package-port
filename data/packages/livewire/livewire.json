@@ -10,8 +10,10 @@
             "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Go."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "A port may never happen: Inertia is the official frontend stack for Laravel for Rust. unscripted-ui is a Livewire-style component library (WebAssembly-based, in progress), not a direct port.",
+            "status": "ported",
+            "name": "livewire",
+            "url": "https://github.com/sdbruder/livewire-rust",
+            "notes": "Community port of the Livewire 4 server on the unchanged upstream JavaScript client: components, actions, nested components, lazy loading, islands, uploads, pagination and make:livewire. Early release (v0.1); modelable bindings and component JS/CSS modules are not wired up yet.",
             "alternatives": [
                 {
                     "name": "unscripted-ui",
