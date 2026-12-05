@@ -14,7 +14,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-nestedset",
-            "url": "https://github.com/axvilab/laravel-nestedset-rs"
+            "url": "https://github.com/axvilab/laravel-nestedset-rs",
+            "alternatives": [
+                {
+                    "name": "laravel-closure-table",
+                    "url": "https://github.com/jfatr/laravel-closure-table-rs"
+                }
+            ]
         }
     }
 }

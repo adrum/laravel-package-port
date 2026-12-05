@@ -49,6 +49,10 @@
                 {
                     "name": "laravel-rust-mcp-access",
                     "url": "https://github.com/bastianhenneberg/laravel-rust-mcp-access"
+                },
+                {
+                    "name": "laravel-mcp-server",
+                    "url": "https://github.com/reusserdesign/laravel-rust-mcp"
                 }
             ]
         }

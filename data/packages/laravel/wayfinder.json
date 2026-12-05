@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Nothing generates TypeScript route functions or types from Go handlers yet."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-wayfinder",
+            "url": "https://github.com/reusserdesign/laravel-go-wayfinder",
+            "notes": "Writes the same actions, routes and runtime files as Wayfinder, with a `wayfinder:generate` command for the Vite plugin."
         },
         "rust": {
             "status": "ported",
