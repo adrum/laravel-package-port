@@ -20,6 +20,10 @@
                 {
                     "name": "unscripted-ui",
                     "url": "https://github.com/mattsplat/unscripted-ui-rust"
+                },
+                {
+                    "name": "oxwire",
+                    "url": "https://github.com/bowerbird-si/oxwire"
                 }
             ]
         }

@@ -29,6 +29,10 @@
                 {
                     "name": "laravel-passkeys",
                     "url": "https://github.com/sanlilab/laravel-rust-auth/tree/main/crates/laravel-passkeys"
+                },
+                {
+                    "name": "laravel-rust-passkeys",
+                    "url": "https://github.com/reusserdesign/laravel-rust-passkeys-server"
                 }
             ]
         }

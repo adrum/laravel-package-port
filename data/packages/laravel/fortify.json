@@ -14,7 +14,13 @@
         "rust": {
             "status": "ported",
             "name": "laravel-fortify",
-            "url": "https://github.com/rivervo/laravel-fortify"
+            "url": "https://github.com/rivervo/laravel-fortify",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-fortify",
+                    "url": "https://github.com/reusserdesign/laravel-rust-fortify"
+                }
+            ]
         }
     }
 }
