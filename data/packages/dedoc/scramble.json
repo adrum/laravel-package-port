@@ -18,6 +18,10 @@
                 {
                     "name": "github.com/Nermin314/lgo-openapi",
                     "url": "https://github.com/Nermin314/lgo-openapi"
+                },
+                {
+                    "name": "github.com/emmajiugo/laravel-go-openapi",
+                    "url": "https://github.com/emmajiugo/laravel-go-openapi"
                 }
             ]
         },

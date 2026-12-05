@@ -11,7 +11,13 @@
         },
         "rust": {
             "status": "not-applicable",
-            "notes": "This is a Blade theme, and Laravel for Rust has no Blade. AdminLTE itself can still be used from MiniJinja or Inertia views."
+            "notes": "This is a Blade theme, and Laravel for Rust has no Blade. AdminLTE itself can still be used from MiniJinja or Inertia views. oxblade-adminlte is an unreleased community port on the oxblade Blade engine that so far covers only the page shell, menus and auth forms.",
+            "alternatives": [
+                {
+                    "name": "oxblade-adminlte",
+                    "url": "https://github.com/bowerbird-si/oxblade-adminlte"
+                }
+            ]
         }
     }
 }
