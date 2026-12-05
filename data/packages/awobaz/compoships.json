@@ -11,9 +11,9 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-compoships",
+            "name": "laravel-compoships-rs",
             "url": "https://github.com/jfatr/laravel-compoships-rs",
-            "notes": "`has_one`, `has_many` and `belongs_to` on composite keys, with eager loading, existence queries, writes and factories. No composite `belongsToMany` or composite primary keys."
+            "notes": "hasOne, hasMany and belongsTo over composite (multi-column) keys, with eager loading, has/whereHas and create/save/associate through the relation. No withCount, make or firstOrCreate/updateOrCreate through the relation."
         }
     }
 }
