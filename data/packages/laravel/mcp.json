@@ -8,9 +8,13 @@
         "go": {
             "status": "ported",
             "name": "laravel-go-mcp",
-            "url": "https://github.com/itsmirik/laravel-go-mcp",
-            "notes": "Community port, in beta. Built on the official MCP Go SDK.",
+            "url": "https://github.com/reusserdesign/laravel-go-mcp",
+            "notes": "Community port, v0.x. Covers progress notifications, completions and OAuth protected resource metadata (with laravel-go-passport); no make:mcp-* generators yet.",
             "alternatives": [
+                {
+                    "name": "laravel-go-mcp",
+                    "url": "https://github.com/itsmirik/laravel-go-mcp"
+                },
                 {
                     "name": "github.com/modelcontextprotocol/go-sdk",
                     "url": "https://github.com/modelcontextprotocol/go-sdk"
@@ -18,10 +22,6 @@
                 {
                     "name": "github.com/mark3labs/mcp-go",
                     "url": "https://github.com/mark3labs/mcp-go"
-                },
-                {
-                    "name": "github.com/reusserdesign/laravel-go-mcp",
-                    "url": "https://github.com/reusserdesign/laravel-go-mcp"
                 }
             ]
         },
@@ -45,10 +45,6 @@
                 {
                     "name": "laravel-rust-mcp-oauth",
                     "url": "https://github.com/bowerbird-si/laravel-rust-mcp-oauth"
-                },
-                {
-                    "name": "laravel-rust-mcp-access",
-                    "url": "https://github.com/bastianhenneberg/laravel-rust-mcp-access"
                 }
             ]
         }
