@@ -10,7 +10,13 @@
             "name": "github.com/spatie/laravel-activitylog-go",
             "url": "https://github.com/spatie/laravel-activitylog-go",
             "official": true,
-            "notes": "Spatie's official Go port."
+            "notes": "Spatie's official Go port.",
+            "alternatives": [
+                {
+                    "name": "github.com/redzuandikasasmito/laragox/activitylog",
+                    "url": "https://github.com/redzuandikasasmito/laragox/tree/main/activitylog"
+                }
+            ]
         },
         "rust": {
             "status": "ported",

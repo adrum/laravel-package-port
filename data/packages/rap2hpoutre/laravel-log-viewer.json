@@ -9,7 +9,13 @@
             "status": "ported",
             "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/logviewer",
             "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/logviewer",
-            "notes": "A log page for the `daily` file channel: files and folders, parsed entries with level, date, context and stack, JSON output, and download, clean and delete actions behind middleware."
+            "notes": "A log page for the `daily` file channel: files and folders, parsed entries with level, date, context and stack, JSON output, and download, clean and delete actions behind middleware.",
+            "alternatives": [
+                {
+                    "name": "github.com/redzuandikasasmito/laragox/logviewer",
+                    "url": "https://github.com/redzuandikasasmito/laragox/tree/main/logviewer"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
