@@ -15,7 +15,14 @@
             "status": "built-in",
             "name": "laravel-rust",
             "url": "https://github.com/laravel/rust-framework",
-            "notes": "Inertia support ships with Laravel for Rust."
+            "notes": "Inertia support ships with Laravel for Rust, built on the official inertia-laravel-rust crate.",
+            "alternatives": [
+                {
+                    "name": "inertia-laravel-rust",
+                    "url": "https://github.com/inertiajs/inertia-laravel-rust",
+                    "official": true
+                }
+            ]
         }
     }
 }

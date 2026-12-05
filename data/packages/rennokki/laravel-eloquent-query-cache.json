@@ -20,6 +20,10 @@
                 {
                     "name": "laravel-query-cache",
                     "url": "https://github.com/jfatr/laravel-query-cache-rs"
+                },
+                {
+                    "name": "laravel-rust-cache-query",
+                    "url": "https://github.com/atldays/laravel-rust-cache-query"
                 }
             ]
         }

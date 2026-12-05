@@ -14,6 +14,10 @@
                 {
                     "name": "github.com/boombuler/barcode",
                     "url": "https://github.com/boombuler/barcode"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-barcode",
+                    "url": "https://github.com/bowerbird-si/laravel-go-barcode"
                 }
             ]
         },
