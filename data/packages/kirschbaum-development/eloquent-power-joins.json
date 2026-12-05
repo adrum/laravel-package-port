@@ -10,8 +10,10 @@
             "notes": "The query builder has `Join`/`LeftJoin` on tables and `Has`/`WhereHas` on relationships, but no joining through a relationship by name."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "The query builder has `join`/`left_join` on tables and `has`/`has_where` on relationships, but no joining through a relationship by name."
+            "status": "ported",
+            "name": "laravel-power-joins",
+            "url": "https://github.com/jfatr/laravel-power-joins-rs",
+            "notes": "Joins through relations (nested, aliased, with extra conditions and soft deletes), existence checks with joins instead of where exists, and ordering by related columns or aggregates. Queries are typed relation chains rather than dot-notation strings."
         }
     }
 }
