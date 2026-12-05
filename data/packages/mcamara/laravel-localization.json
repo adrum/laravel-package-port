@@ -18,8 +18,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laralang ports Laralang, a different package, and laravel-localization covers translations and translated routes but not this package's locale URL prefixes and redirect middleware.",
+            "status": "ported",
+            "name": "laravel-localized-routes",
+            "url": "https://github.com/ozkanozcan/laravel-localized-routes-rust",
+            "notes": "Locale URL prefixes with a hidden default locale, translated routes, the redirect, session and cookie middleware, language negotiation and selector helpers. laralang ports Laralang, a different package.",
             "alternatives": [
                 {
                     "name": "laralang",

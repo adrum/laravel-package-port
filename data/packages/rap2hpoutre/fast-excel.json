@@ -21,8 +21,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No direct port yet. spatie-simple-excel ports spatie/simple-excel, a different package that reads and writes Excel, CSV and ODS files.",
+            "status": "ported",
+            "name": "laravel-fast-excel",
+            "url": "https://github.com/jfatr/laravel-fast-excel-rs",
+            "notes": "Streaming XLSX, ODS and CSV export and import, several sheets, styles and downloads. spatie-simple-excel ports spatie/simple-excel, a different package.",
             "alternatives": [
                 {
                     "name": "spatie-simple-excel",

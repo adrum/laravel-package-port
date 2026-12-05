@@ -4,5 +4,12 @@
     "description": "FCM (Firebase Cloud Messaging) Notifications Driver for Laravel",
     "repository": "https://github.com/laravel-notification-channels/fcm",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-fcm",
+            "url": "https://github.com/ozkanozcan/laravel-fcm-rust",
+            "notes": "FCM HTTP v1 notification channel with the same message builders, topic sending and several Firebase projects."
+        }
+    }
 }
