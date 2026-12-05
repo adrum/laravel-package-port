@@ -11,9 +11,9 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-has-many-deep",
+            "name": "laravel-has-many-deep-rs",
             "url": "https://github.com/jfatr/laravel-has-many-deep-rs",
-            "notes": "Deep relations over has-many, belongs-to, pivot and morph hops, with eager loading, existence, counts, soft deletes, intermediate and pivot columns, and concatenation. Loads through its own methods rather than `with`."
+            "notes": "HasManyDeep/HasOneDeep over any number of has-many, belongs-to, pivot and morph hops, with composite keys, soft deletes, eager loading and existence/count queries. Eager loading goes through its own load(), not laravel-rust's with()."
         }
     }
 }
