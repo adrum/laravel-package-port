@@ -33,6 +33,10 @@
                 {
                     "name": "laravel-rust-sso-server",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-sso-server"
+                },
+                {
+                    "name": "passport",
+                    "url": "https://github.com/reusserdesign/laravel-rust-passport"
                 }
             ]
         }

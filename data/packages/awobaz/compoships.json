@@ -10,8 +10,10 @@
             "notes": "Relationship tags take a single `foreign_key` and `local_key`, so relationships over composite keys aren't supported."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Relationship attributes take a single `foreign_key` and `local_key`, so relationships over composite keys aren't supported."
+            "status": "ported",
+            "name": "laravel-compoships",
+            "url": "https://github.com/jfatr/laravel-compoships-rs",
+            "notes": "`has_one`, `has_many` and `belongs_to` on composite keys, with eager loading, existence queries, writes and factories. No composite `belongsToMany` or composite primary keys."
         }
     }
 }

@@ -9,7 +9,14 @@
             "status": "needs-port"
         },
         "rust": {
-            "status": "needs-port"
+            "status": "needs-port",
+            "notes": "laravel-adjacency-list ports the tree relationships (ancestors, descendants, bloodline, trees, scopes) as query builders, but not graph relationships, eager loading of the recursive relations, cycle detection or the `...OfDescendants` relations.",
+            "alternatives": [
+                {
+                    "name": "laravel-adjacency-list",
+                    "url": "https://github.com/jfatr/laravel-adjacency-list-rs"
+                }
+            ]
         }
     }
 }

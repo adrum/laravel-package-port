@@ -10,8 +10,10 @@
             "notes": "`has_many_through` chains exactly two relationships, and each step must be has-one, has-many or morph. Deeper chains aren't supported."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "`#[has_many_through]` chains exactly two relationships, and each step must be has-one, has-many or morph. Deeper chains aren't supported."
+            "status": "ported",
+            "name": "laravel-has-many-deep",
+            "url": "https://github.com/jfatr/laravel-has-many-deep-rs",
+            "notes": "Deep relations over has-many, belongs-to, pivot and morph hops, with eager loading, existence, counts, soft deletes, intermediate and pivot columns, and concatenation. Loads through its own methods rather than `with`."
         }
     }
 }
