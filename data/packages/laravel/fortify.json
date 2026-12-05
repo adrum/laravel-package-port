@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: login, password resets and email verification are built in, but your app writes the routes, and there is no two-factor authentication."
+            "status": "ported",
+            "name": "laravel-go-fortify",
+            "url": "https://github.com/reusserdesign/laravel-go-fortify",
+            "notes": "Every Fortify feature: its routes, login pipeline, registration, password resets, email verification, profile and password updates, password confirmation, two-factor authentication, and passkeys through laravel-go-passkeys, as Fortify uses laravel/passkeys."
         },
         "rust": {
             "status": "ported",
