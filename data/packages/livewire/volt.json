@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Depends on a Livewire port."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-volt",
+            "url": "https://github.com/reusserdesign/laravel-go-volt",
+            "notes": "Volt's functional API (state, actions, computed values, hooks, validation, layout and title) on laravel-go-livewire. No single-file Blade components."
         },
         "rust": {
             "status": "needs-port",

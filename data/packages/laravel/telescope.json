@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No dashboard yet. Tracing exports requests, queries, cache calls, jobs and outgoing HTTP calls over OpenTelemetry, which you can browse in Jaeger."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-telescope",
+            "url": "https://github.com/reusserdesign/laravel-go-telescope",
+            "notes": "Telescope's watchers, tables, API, commands and its unchanged dashboard at `/telescope`. Jobs are recorded when they run, not when dispatched."
         },
         "rust": {
             "status": "needs-port",

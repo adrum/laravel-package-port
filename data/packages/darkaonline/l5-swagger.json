@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-go-openapi (a Scramble-style package) generates OpenAPI 3.1 docs from code with Swagger UI or Scalar, but not from annotations. `github.com/swaggo/swag` is a general-purpose library that generates docs from comment annotations; `http-swagger` serves the UI as a standard handler.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-swagger",
+            "url": "https://github.com/reusserdesign/laravel-go-swagger",
+            "notes": "`l5-swagger:generate`, `/docs` and Swagger UI with L5-Swagger's routes and settings. Documents are built from routes, Go types and swag-style comments instead of swagger-php annotations.",
             "alternatives": [
                 {
                     "name": "github.com/swaggo/swag",

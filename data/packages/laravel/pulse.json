@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No dashboard yet. OpenTelemetry tracing is built in for performance data."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-pulse",
+            "url": "https://github.com/reusserdesign/laravel-go-pulse",
+            "notes": "Pulse's recorders and tables, with a server-rendered dashboard at `/pulse` that can share a database with PHP apps. No custom cards."
         },
         "rust": {
             "status": "ported",

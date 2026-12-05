@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Laravel for Go supports PostgreSQL, MySQL/MariaDB and SQLite. MongoDB's official Go driver works directly, but not with models.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-mongodb",
+            "url": "https://github.com/reusserdesign/laravel-go-mongodb",
+            "notes": "Query builder, aggregations, Atlas Search, document models with relationships and embedded documents, schema builder, migrations, and cache, session, queue and search drivers. No hybrid SQL relations, morph relations or GridFS.",
             "alternatives": [
                 {
                     "name": "go.mongodb.org/mongo-driver",

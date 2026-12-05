@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "Partly covered: the built-in `s3` disk can likely point at GCS's S3-compatible endpoint with HMAC keys, but Laravel doesn't document it. There is no native driver with service-account credentials."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-google-cloud-storage",
+            "url": "https://github.com/reusserdesign/laravel-go-google-cloud-storage",
+            "notes": "A `gcs` disk on Google's Go client: streaming, visibility, public URLs and signed temporary download and upload URLs."
         },
         "rust": {
             "status": "needs-port",

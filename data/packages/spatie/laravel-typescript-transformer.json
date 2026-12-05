@@ -10,6 +10,12 @@
             "name": "laravel-typescript-transformer",
             "url": "https://github.com/jfatr/laravel-typescript-transformer-rs",
             "notes": "`#[typescript]` types, models, enums, custom transformers and the `typescript:transform` command. No Spatie enum or state transformers."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-typescript-transformer",
+            "url": "https://github.com/reusserdesign/laravel-go-typescript-transformer",
+            "notes": "Go structs and enums to TypeScript, with the transform command, providers and a manifest. No route providers or Laravel Data support."
         }
     }
 }

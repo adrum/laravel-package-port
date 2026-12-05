@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/xuri/excelize/v2` is a general-purpose library, not a Laravel package. Reads and writes Excel files; exporting queries or queuing exports is up to you.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-excel",
+            "url": "https://github.com/reusserdesign/laravel-go-excel",
+            "notes": "Exports from collections, queries and views, imports into models with heading rows, validation, batch inserts, chunk reading, queued exports and imports, events and a test fake. No charts, drawings or XLS.",
             "alternatives": [
                 {
                     "name": "github.com/xuri/excelize/v2",

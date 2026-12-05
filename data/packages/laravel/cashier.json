@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No billing integration yet. Stripe's official Go SDK covers the API, but not subscriptions on your models.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-cashier",
+            "url": "https://github.com/reusserdesign/laravel-go-cashier",
+            "notes": "Stripe customers, subscriptions with several prices, trials, swaps, Checkout, invoices, charges, refunds, metered billing, Stripe Tax, the billing portal and webhooks, on Cashier's tables. No invoice PDFs.",
             "alternatives": [
                 {
                     "name": "github.com/stripe/stripe-go",

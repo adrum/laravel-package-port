@@ -6,8 +6,10 @@
     "first_party": true,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "OpenTelemetry tracing is built in, but there is no Nightwatch agent for Go yet."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-nightwatch",
+            "url": "https://github.com/reusserdesign/laravel-go-nightwatch",
+            "notes": "Records requests, queries, cache, commands, scheduled tasks, jobs, exceptions, logs, mail, notifications, outgoing requests and users, and ships them through the Nightwatch agent."
         },
         "rust": {
             "status": "needs-port",

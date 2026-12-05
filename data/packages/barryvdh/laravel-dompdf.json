@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go library renders HTML to PDF without a browser. chromedp can print a rendered view to PDF through headless Chrome, but nothing wraps this for Laravel for Go.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-dompdf",
+            "url": "https://github.com/reusserdesign/laravel-go-dompdf",
+            "notes": "laravel-dompdf's API for HTML, views and files, rendered in pure Go by webrender (a WeasyPrint port) or optionally headless Chrome instead of dompdf, so layouts can differ.",
             "alternatives": [
                 {
                     "name": "github.com/chromedp/chromedp",
