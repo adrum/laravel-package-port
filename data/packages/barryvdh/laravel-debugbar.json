@@ -15,6 +15,10 @@
                 {
                     "name": "github.com/pjadanowski/laravel-go-debugbar",
                     "url": "https://github.com/pjadanowski/laravel-go-debugbar"
+                },
+                {
+                    "name": "github.com/eznix86/laravel-go-debugbar",
+                    "url": "https://github.com/eznix86/laravel-go-debugbar"
                 }
             ]
         },

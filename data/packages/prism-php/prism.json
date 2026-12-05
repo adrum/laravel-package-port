@@ -22,7 +22,7 @@
         },
         "rust": {
             "status": "needs-port",
-            "notes": "No Laravel port yet. laravel-ai ports laravel/ai, a different package, and talks to OpenAI, Anthropic and Gemini with tools, structured output and streaming. `rig-core` and `genai` are general-purpose libraries.",
+            "notes": "No Laravel port yet. laravel-ai ports laravel/ai, a different package, and talks to OpenAI, Anthropic and Gemini with tools, structured output and streaming. `rig-core` and `genai` are general-purpose libraries. laravel-rust-ai-gateway is a multi-provider chat client for Laravel for Rust with streaming, not a port of Prism's API.",
             "alternatives": [
                 {
                     "name": "laravel-ai",
@@ -35,6 +35,10 @@
                 {
                     "name": "genai",
                     "url": "https://github.com/jeremychone/rust-genai"
+                },
+                {
+                    "name": "laravel-rust-ai-gateway",
+                    "url": "https://github.com/kitze/laravel-rust-ai-gateway"
                 }
             ]
         }
