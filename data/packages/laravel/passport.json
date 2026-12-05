@@ -19,9 +19,14 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-passport",
-            "url": "https://github.com/rivervo/laravel-passport",
+            "name": "laravel-rust-passport",
+            "url": "https://github.com/reusserdesign/laravel-rust-passport",
+            "notes": "Every Passport grant: authorization codes with PKCE, refresh tokens, client credentials, the device authorization grant, personal access tokens, and opt-in password and implicit grants. Passport's tables, columns and token formats, so it can share a database with a PHP Passport app and each accepts the other's tokens. Also scopes and client-only middleware, the consent screen with prompt=none/login/consent, the JSON API routes, managing clients in code, the `laravel_token` cookie, events, test helpers, and Passport's key files and commands. Adds dynamic client registration, discovery, revocation and RFC 8707 resource tokens. One user type per install.",
             "alternatives": [
+                {
+                    "name": "laravel-passport",
+                    "url": "https://github.com/rivervo/laravel-passport"
+                },
                 {
                     "name": "oauth-provider-laravel",
                     "url": "https://github.com/DocSpring/oauth-provider-laravel-rs"
@@ -33,10 +38,6 @@
                 {
                     "name": "laravel-rust-sso-server",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-sso-server"
-                },
-                {
-                    "name": "laravel-rust-passport",
-                    "url": "https://github.com/reusserdesign/laravel-rust-passport"
                 }
             ]
         }
