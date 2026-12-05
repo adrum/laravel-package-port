@@ -5,11 +5,17 @@
     "repository": "https://github.com/laracasts/flash",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/flash",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/flash",
+            "notes": "Port of the package: `success`, `error`, `warning`, `info`, overlays, `important`, several messages per request, the `flash_notification` session key and the bundled Bootstrap view as a template function. Messages are HTML-escaped unless marked as trusted."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-flash",
             "url": "https://github.com/ozkanozcan/laravel-flash-rust",
-            "notes": "Same session key and message fields: levels, overlays, important alerts and Bootstrap markup in MiniJinja views."
+            "notes": "Port of the package: `success`, `error`, `warning`, `info`, overlays, `important`, several messages per request, the `flash_notification` session key and the bundled Bootstrap view as a template function. Messages are HTML-escaped unless marked as trusted."
         }
     }
 }

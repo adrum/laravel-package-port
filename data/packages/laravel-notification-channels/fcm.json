@@ -5,11 +5,17 @@
     "repository": "https://github.com/laravel-notification-channels/fcm",
     "first_party": false,
     "ports": {
+        "go": {
+            "status": "ported",
+            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fcm",
+            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fcm",
+            "notes": "Port of the channel on the FCM HTTP v1 API: token, topic and condition messages, notification, data and the android, apns and webpush sections, multicast with per-token results, a failure event for pruning tokens and named Firebase projects. Talks to the API directly instead of wrapping a Firebase SDK."
+        },
         "rust": {
             "status": "ported",
             "name": "laravel-fcm",
             "url": "https://github.com/ozkanozcan/laravel-fcm-rust",
-            "notes": "FCM HTTP v1 notification channel with the same message builders, topic sending and several Firebase projects."
+            "notes": "Port of the channel on the FCM HTTP v1 API: token, topic and condition messages, notification, data and the android, apns and webpush sections, multicast with per-token results, a failure event for pruning tokens and named Firebase projects. Talks to the API directly instead of wrapping a Firebase SDK."
         }
     }
 }
