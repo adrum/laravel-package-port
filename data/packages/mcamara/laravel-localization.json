@@ -21,7 +21,7 @@
             "status": "ported",
             "name": "laravel-localized-routes",
             "url": "https://github.com/ozkanozcan/laravel-localized-routes-rust",
-            "notes": "Locale URL prefixes with a hidden default locale, translated routes, the redirect, session and cookie middleware, language negotiation and selector helpers. laralang ports Laralang, a different package.",
+            "notes": "Port of the package: locale URL prefixes with a hidden default locale, per-locale route registration, translated route segments, the redirect, session and cookie middlewares, Accept-Language negotiation and language selector helpers. No ViewPath middleware.",
             "alternatives": [
                 {
                     "name": "laralang",

@@ -37,6 +37,10 @@
                 {
                     "name": "kolay-xlsx-stream-laravel",
                     "url": "https://github.com/turgutahmet/kolay-xlsx-stream-rs"
+                },
+                {
+                    "name": "laravel-fastexcel",
+                    "url": "https://github.com/ozkanozcan/laravel-fast-excel-rust"
                 }
             ]
         }

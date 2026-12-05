@@ -22,16 +22,14 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "No complete port yet. laravel-notification-channels covers text, keyboards, files and locations, but not polls, contacts, venues, dice, media groups or the Telegram client.",
+            "status": "ported",
+            "name": "laravel-telegram",
+            "url": "https://github.com/ozkanozcan/laravel-telegram-rust",
+            "notes": "Port of the channel: text, keyboards, files, media groups, locations, venues, contacts, polls, dice, updates, on-demand routes, the failure event and the Telegram client. No Blade views on messages.",
             "alternatives": [
                 {
                     "name": "laravel-notification-channels",
                     "url": "https://github.com/rivervo/laravel-notification-channels"
-                },
-                {
-                    "name": "laravel-telegram",
-                    "url": "https://github.com/ozkanozcan/laravel-telegram-rust"
                 },
                 {
                     "name": "laravel-telegram-channel",
