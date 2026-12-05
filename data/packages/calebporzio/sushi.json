@@ -4,5 +4,12 @@
     "description": "Eloquent's missing \"array\" driver.",
     "repository": "https://github.com/calebporzio/sushi",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-sushi-rs",
+            "url": "https://github.com/jfatr/laravel-sushi-rs",
+            "notes": "Array-backed models on a cached SQLite connection, with rows from code or read at runtime, schemas and relations both ways. A sushi model's relation to a regular model needs the regular model to name its connection."
+        }
+    }
 }
