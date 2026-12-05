@@ -11,9 +11,9 @@
         },
         "rust": {
             "status": "ported",
-            "name": "laravel-belongs-to-through",
+            "name": "laravel-belongs-to-through-rs",
             "url": "https://github.com/jfatr/laravel-belongs-to-through-rs",
-            "notes": "Any number of intermediate models, custom keys, aliases, soft deletes, eager loading and existence queries. Loads through its own methods rather than `with`; no `withDefault` or aggregates."
+            "notes": "BelongsToThrough over any number of intermediate models, with custom keys, table aliases, soft deletes, eager loading and existence queries. Eager loading goes through its own eager_load(), not laravel-rust's with(); no withDefault or withCount."
         }
     }
 }
