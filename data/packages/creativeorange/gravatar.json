@@ -4,5 +4,12 @@
     "description": "A Laravel Gravatar package for retrieving gravatar image URLs or checking the existance of an image.",
     "repository": "https://github.com/brainpink/gravatar",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-gravatar",
+            "url": "https://github.com/bowerbird-si/laravel-rust-gravatar",
+            "notes": "Gravatar URLs, configuration groups, existence checks and a MiniJinja template helper, tested against fixtures from the PHP package. Marked pre-release, with no tagged or crates.io release yet."
+        }
+    }
 }
