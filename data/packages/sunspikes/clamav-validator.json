@@ -1,0 +1,19 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "sunspikes/clamav-validator",
+    "description": "Custom Laravel anti-virus validator for file uploads using ClamAV.",
+    "repository": "https://github.com/sunspikes/clamav-validator",
+    "first_party": false,
+    "capabilities": [
+        "validation",
+        "file-uploads"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-clamav",
+            "url": "https://github.com/bowerbird-si/laravel-rust-clamav",
+            "notes": "Community port of 4.0.0 with the ClamAv upload rule, clamd over Unix and TCP sockets and a test fake; published on crates.io but marked alpha."
+        }
+    }
+}
