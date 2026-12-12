@@ -13,7 +13,14 @@
             "status": "ported",
             "name": "laravel-page-speed",
             "url": "https://github.com/momotombodevs/laravel-rust/tree/main/crates/page-speed",
-            "notes": "Middleware that collapses whitespace, removes comments, elides attributes and quotes, trims URLs, prefetches DNS and defers JavaScript. No InlineCss middleware yet, and inline CSS and JavaScript are not minified."
+            "notes": "Middleware that collapses whitespace, removes comments, elides attributes and quotes, trims URLs, prefetches DNS and defers JavaScript. No InlineCss middleware yet, and inline CSS and JavaScript are not minified.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-page-speed",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-page-speed",
+                    "relation": "port"
+                }
+            ]
         }
     }
 }
