@@ -21,6 +21,12 @@
                     "relation": "port"
                 }
             ]
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "laravel-go-page-speed",
+            "url": "https://github.com/bowerbird-si/laravel-go-page-speed",
+            "notes": "Alpha, per its README. Direct port of laravel-page-speed 4.4.4, maintained by Bowerbird SI and released as v0.1.0: all eight HTML transforms (InlineCSS opt-in) plus the API middleware for ETags, JSON minification, gzip compression, response caching, performance headers and health checks. Its parity.toml lists 42 abilities (25 covered, 17 deliberate differences), checked against 88 PHP-generated fixtures. No Brotli compression."
         }
     }
 }
