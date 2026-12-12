@@ -14,6 +14,12 @@
             "name": "laravel-rust-clamav",
             "url": "https://github.com/bowerbird-si/laravel-rust-clamav",
             "notes": "Community port of 4.0.0 with the ClamAv upload rule, clamd over Unix and TCP sockets and a test fake; published on crates.io but marked alpha."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "laravel-go-clamav",
+            "url": "https://github.com/bowerbird-si/laravel-go-clamav",
+            "notes": "Alpha (v0.1.0), per its README. Community port of 4.0.0 with the ClamAV upload rule, clamd over Unix and TCP sockets and a test fake; its parity.toml lists 24 abilities (20 covered, 4 deliberate differences). Configured through CLAMAV_* environment variables instead of published config."
         }
     }
 }
