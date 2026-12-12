@@ -10,11 +10,25 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. You can point playwright-go or chromedp at `laravel dev` in the meantime."
+            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. Laravel Browser runs real-Chrome tests with forms, scoping, waiting, dialogs and ActingAs, but has no page objects or components, multiple browsers, iframes, hover or drag, or cookie assertions.",
+            "alternatives": [
+                {
+                    "name": "github.com/jackbayliss/laravel-browser/go",
+                    "url": "https://github.com/jackbayliss/laravel-browser/tree/main/go",
+                    "relation": "similar"
+                }
+            ]
         },
         "rust": {
             "status": "needs-port",
-            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. You can point Playwright at `laravel dev` in the meantime."
+            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. Laravel Browser runs real-Chrome tests with forms, scoping, waiting, dialogs and acting_as, but has no page objects or components, multiple browsers, iframes, hover or drag, or cookie assertions.",
+            "alternatives": [
+                {
+                    "name": "laravel-browser",
+                    "url": "https://github.com/jackbayliss/laravel-browser/tree/main/rust",
+                    "relation": "similar"
+                }
+            ]
         }
     }
 }
