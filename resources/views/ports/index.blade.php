@@ -9,6 +9,10 @@
         <title>Laravel Package Port Status</title>
 
         @vite(['resources/css/app.css', 'resources/js/app.js'])
+
+        <!-- Fathom - beautiful, simple website analytics -->
+        <script src="https://cdn.usefathom.com/script.js" data-site="ILYNSYAT" defer></script>
+        <!-- / Fathom -->
     </head>
     <body class="min-h-screen bg-white font-sans text-black antialiased dark:bg-zinc-950 dark:text-white">
         @php($coverageStatuses = [App\Enums\PortStatus::Ported, App\Enums\PortStatus::BuiltIn, App\Enums\PortStatus::NotApplicable, App\Enums\PortStatus::InProgress, App\Enums\PortStatus::NeedsPort])
