@@ -1,0 +1,26 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "emailit/emailit-laravel",
+    "description": "Laravel integration for the Emailit Email API",
+    "repository": "https://github.com/emailit/emailit-laravel",
+    "first_party": false,
+    "capabilities": [
+        "email"
+    ],
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "emailit-laravel",
+            "url": "https://github.com/emailit/emailit-laravel-rust",
+            "official": true,
+            "notes": "Official Emailit mail transport for Laravel for Rust, with template, scheduling, tracking and metadata options."
+        },
+        "go": {
+            "status": "ported",
+            "name": "github.com/emailit/emailit-laravel-go",
+            "url": "https://github.com/emailit/emailit-laravel-go",
+            "official": true,
+            "notes": "Official Emailit mail transport for Laravel for Go, with template, scheduling, tracking and metadata options."
+        }
+    }
+}

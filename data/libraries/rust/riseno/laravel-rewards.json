@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-rewards",
+    "name": "laravel-rewards",
+    "description": "Loyalty points for Laravel for Rust: an append-only points ledger with earning rules, expiry, refunds, tiers with perks and a rewards catalog.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-currency"
+        }
+    ]
+}
