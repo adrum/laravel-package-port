@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/plugins/impersonate",
+    "name": "github.com/tungstengo/tungsten/plugins/impersonate",
+    "description": "Impersonation for the Tungsten admin panel: sign in as a user from their row and return to your own account with one click.",
+    "status": "in-progress",
+    "capabilities": [
+        "user-administration"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/tungstengo/tungsten/admin"
+        },
+        {
+            "type": "similar-to",
+            "target": "lab404/laravel-impersonate"
+        }
+    ]
+}

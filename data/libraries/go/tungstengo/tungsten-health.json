@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/plugins/health",
+    "name": "github.com/tungstengo/tungsten/plugins/health",
+    "description": "System health page for the Tungsten admin panel: checks the database, cache, storage, queue, scheduler and production settings.",
+    "status": "in-progress",
+    "capabilities": [
+        "health-checks"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/tungstengo/tungsten/admin"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-health"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/plugins/backup",
+    "name": "github.com/tungstengo/tungsten/plugins/backup",
+    "description": "Database backups for the Tungsten admin panel: daily and on-demand dumps to a disk, pruned to the last few and downloadable from the panel.",
+    "status": "in-progress",
+    "capabilities": [
+        "backups"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/tungstengo/tungsten/admin"
+        },
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-backup"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/tungstengo/tungsten/tree/main/plugins/logs",
+    "name": "github.com/tungstengo/tungsten/plugins/logs",
+    "description": "Log viewer for the Tungsten admin panel: keeps the app's warnings and errors in the database to search, filter and prune in the panel.",
+    "status": "in-progress",
+    "capabilities": [
+        "log-viewer"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/tungstengo/tungsten/admin"
+        },
+        {
+            "type": "similar-to",
+            "target": "opcodesio/log-viewer"
+        }
+    ]
+}
