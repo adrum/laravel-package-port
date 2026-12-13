@@ -1,9 +1,10 @@
 <?php
 
 use App\Http\Controllers\Api\CatalogController;
+use App\Http\Middleware\RecordUsage;
 use Illuminate\Support\Facades\Route;
 
-Route::prefix('v1')->name('api.')->middleware('throttle:120,1')->controller(CatalogController::class)->group(function () {
+Route::prefix('v1')->name('api.')->middleware(['throttle:120,1', RecordUsage::class.':api'])->controller(CatalogController::class)->group(function () {
     Route::get('/', 'index')->name('index');
     Route::get('packages', 'packages')->name('packages.index');
     Route::get('packages/{vendor}/{package}', 'package')->name('packages.show');

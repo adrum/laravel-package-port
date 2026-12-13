@@ -2,13 +2,14 @@
 
 use App\Http\Controllers\DirectoryController;
 use App\Http\Controllers\PortStatusController;
+use App\Http\Middleware\RecordUsage;
 use App\Mcp\Servers\CatalogServer;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [DirectoryController::class, 'index'])->name('directory.index');
 Route::get('/ports', [PortStatusController::class, 'index'])->name('ports.index');
-Route::get('/packages.json', [PortStatusController::class, 'json'])->name('ports.json');
+Route::get('/packages.json', [PortStatusController::class, 'json'])->name('ports.json')->middleware(RecordUsage::class.':json');
 Route::get('/directory', fn (Request $request) => redirect()->route('directory.index', $request->query(), 301));
 Route::get('/agents', fn () => view('agents', ['tools' => collect(CatalogServer::TOOLS)->map(fn (string $tool) => app($tool))]))->name('agents');
 
