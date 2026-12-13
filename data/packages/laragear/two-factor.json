@@ -13,7 +13,14 @@
             "name": "laracrust-two-factor",
             "url": "https://github.com/Laracrust/TwoFactor",
             "official": true,
-            "notes": "TOTP with recovery codes, safe devices, events, require and confirm middleware, throttling, views and translations. Laravel Boost files are included but not consumed by laravel-rust 0.2 yet."
+            "notes": "TOTP with recovery codes, safe devices, events, require and confirm middleware, throttling, views and translations. Laravel Boost files are included but not consumed by laravel-rust 0.2 yet.",
+            "alternatives": [
+                {
+                    "name": "laravel-mfa",
+                    "url": "https://github.com/riseno/laravel-mfa",
+                    "relation": "similar"
+                }
+            ]
         },
         "go": {
             "status": "ported",

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/adrum/laravel-go-unix-domain-sockets",
+    "name": "github.com/adrum/laravel-go-unix-domain-sockets",
+    "description": "Serves a Laravel for Go application on a unix domain socket behind nginx or Caddy instead of a TCP port.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

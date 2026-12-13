@@ -17,7 +17,14 @@
             "name": "laravel-rust-flux-react",
             "url": "https://github.com/laravel/laravel-rust-flux-react",
             "official": true,
-            "notes": "Official starter kit with registration, login, logout and password reset, built with Inertia, React and Flux for React."
+            "notes": "Official starter kit with registration, login, logout and password reset, built with Inertia, React and Flux for React.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-breeze",
+                    "url": "https://github.com/reusserdesign/laravel-rust-breeze",
+                    "relation": "port"
+                }
+            ]
         }
     }
 }

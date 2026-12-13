@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. Laravel Browser runs real-Chrome tests with forms, scoping, waiting, dialogs and ActingAs, but has no page objects or components, multiple browsers, iframes, hover or drag, or cookie assertions.",
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-dusk",
+            "url": "https://github.com/reusserdesign/laravel-go-dusk",
+            "notes": "Community port of Dusk's fluent browser API over ChromeDriver: pages, components, multiple browsers, LoginAs, waits, screenshots and console logs on failure, and the dusk commands.",
             "alternatives": [
                 {
                     "name": "github.com/jackbayliss/laravel-browser/go",
@@ -20,8 +22,10 @@
             ]
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "The built-in testing covers HTTP, JSON, Inertia and views, but not real browsers. Laravel Browser runs real-Chrome tests with forms, scoping, waiting, dialogs and acting_as, but has no page objects or components, multiple browsers, iframes, hover or drag, or cookie assertions.",
+            "status": "in-progress",
+            "name": "laravel-rust-dusk",
+            "url": "https://github.com/reusserdesign/laravel-rust-dusk",
+            "notes": "Not published on crates.io yet. Community port of Dusk's fluent browser API over ChromeDriver, with pages, components, multiple browsers, login helpers, failure screenshots and the dusk commands.",
             "alternatives": [
                 {
                     "name": "laravel-browser",

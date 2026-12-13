@@ -15,8 +15,10 @@
             "notes": "Volt's functional API (state, actions, computed values, hooks, validation, layout and title) on laravel-go-livewire. No single-file Blade components."
         },
         "rust": {
-            "status": "needs-port",
-            "notes": "Depends on a Livewire port."
+            "status": "in-progress",
+            "name": "laravel-rust-volt",
+            "url": "https://github.com/reusserdesign/laravel-rust-volt",
+            "notes": "Not published on crates.io yet. Community port of Volt's functional API (state, actions, computed values, hooks, validation, layout and title) on laravel-rust-livewire."
         }
     }
 }

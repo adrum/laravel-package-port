@@ -48,6 +48,11 @@
                     "name": "edsuuu/rustwire",
                     "url": "https://github.com/edsuuu/rustwire",
                     "relation": "port"
+                },
+                {
+                    "name": "laravel-rust-livewire",
+                    "url": "https://github.com/reusserdesign/laravel-rust-livewire",
+                    "relation": "port"
                 }
             ]
         }
