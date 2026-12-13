@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/chambaz/russet",
+    "name": "russet",
+    "description": "Publishes a Laravel for Rust application's routes and Markdown collections as a static website.",
+    "status": "ported",
+    "capabilities": [
+        "templating",
+        "response-caching"
+    ]
+}

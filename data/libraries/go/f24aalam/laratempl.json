@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/f24aalam/laratempl",
+    "name": "github.com/f24aalam/laratempl",
+    "description": "Type-safe templ views for Laravel for Go, wired into routing, forms, sessions, authentication and Vite.",
+    "status": "ported",
+    "capabilities": [
+        "templating"
+    ]
+}

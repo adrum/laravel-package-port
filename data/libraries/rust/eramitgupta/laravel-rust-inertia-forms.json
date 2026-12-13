@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/eramitgupta/laravel-rust-inertia-forms",
+    "name": "laravel-rust-inertia-forms",
+    "description": "Define forms with fields, layout and validation in Laravel for Rust and render them with Inertia in Vue, React or Svelte.",
+    "status": "ported",
+    "capabilities": [
+        "ui-components",
+        "validation"
+    ]
+}
