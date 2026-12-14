@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/adrum/laravel-rust-unix-domain-sockets",
+    "name": "laravel-rust-unix-domain-sockets",
+    "description": "Serves a Laravel for Rust application on a unix domain socket behind nginx or Caddy instead of a TCP port.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

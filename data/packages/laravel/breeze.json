@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "New apps come with Inertia and React but no login, registration or password reset pages. The auth functions are built in, but an auth starter kit is a real gap."
+            "status": "ported",
+            "name": "github.com/reusserdesign/laravel-go-breeze",
+            "url": "https://github.com/reusserdesign/laravel-go-breeze",
+            "notes": "Publishes login, registration, password reset, email verification, password confirmation and profile handlers, routes, pages and tests into the application, with React, Vue, HTML (html/template and Alpine.js) or API stacks. No Livewire stacks."
         },
         "rust": {
             "status": "ported",
