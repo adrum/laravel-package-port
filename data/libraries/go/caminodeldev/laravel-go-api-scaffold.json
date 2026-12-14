@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/caminodeldev/laravel-go-api-scaffold",
+    "name": "github.com/caminodeldev/laravel-go-api-scaffold",
+    "description": "Code generators for Laravel for Go that inspect a PostgreSQL schema and generate ORM models, DTOs and REST API handlers, with optional Laravel commands.",
+    "status": "ported",
+    "capabilities": [
+        "database-reverse-engineering",
+        "rest-apis"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "reliese/laravel"
+        }
+    ]
+}

@@ -14,7 +14,7 @@
             "name": "Filament for Go",
             "url": "https://filamentphp.com/go",
             "official": true,
-            "notes": "Filament's official Go port is in progress, confirmed by the Filament team. Tungsten is a community admin panel modelled on Filament, rendered with Inertia and React; Tabletop is an early-alpha admin panel builder with its own API.",
+            "notes": "Filament's official Go port is in progress, confirmed by the Filament team. florinp/tungsten is a community admin panel modelled on Filament, rendered with Inertia and React; tungstengo/tungsten is an unrelated alpha admin panel with its own API and an embedded React interface; Tabletop is an early-alpha admin panel builder with its own API.",
             "alternatives": [
                 {
                     "name": "github.com/florinp/tungsten",
@@ -39,6 +39,11 @@
                 {
                     "name": "Pulsar",
                     "url": "https://github.com/PulsarLaravel/Pulsar/tree/main/pulsar-go"
+                },
+                {
+                    "name": "github.com/tungstengo/tungsten/admin",
+                    "url": "https://github.com/tungstengo/tungsten",
+                    "relation": "similar"
                 }
             ]
         },

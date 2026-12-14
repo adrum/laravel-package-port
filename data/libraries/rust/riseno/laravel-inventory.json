@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-inventory",
+    "name": "laravel-inventory",
+    "description": "Products, options, variants and stock for Laravel for Rust: stock holds that never oversell, an append-only movement log and stock events through an outbox.",
+    "status": "ported",
+    "capabilities": [
+        "money-and-currency"
+    ],
+    "relations": [
+        {
+            "type": "depends-on",
+            "target": "rust:github.com/riseno/laravel-currency"
+        }
+    ]
+}
